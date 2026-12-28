@@ -1,0 +1,14 @@
+# Variables
+name = "Student"
+age = 19
+course = "Biotechnology"
+
+# Output
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
+
+# Input
+city = input("Enter your city: ")
+
+print("Your city is:", city)
